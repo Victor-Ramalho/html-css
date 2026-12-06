@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media-query.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+</head>
+<body onresize="mudouTamanho()">
+    <header>
+        <h1>Meu Site</h1>
+        <span id="burguer" class="material-symbols-outlined" onclick="ClickMenu()">
+menu
+</span>
+        <menu id="itens">
+            <ul>
+                <li><a href="#">Opção 1</a></li>
+                <li><a href="#">Opção 2</a></li>
+                <li><a href="#">Opção 3</a></li>
+                <li><a href="#">Opção 4</a></li>
+                <li><a href="#">Opção 5</a></li>
+            </ul>
+        </menu>
+    </header>
+
+    <main>
+        <article>
+            <h2>Testando Media Queries</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vel labore vitae necessitatibus reiciendis voluptatibus, nihil praesentium quia cum possimus magnam nobis recusandae dicta officiis minima blanditiis sequi nulla perferendis accusantium. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, cumque repudiandae nihil nisi non neque asperiores ullam tempora quas nesciunt rerum adipisci nam labore veniam necessitatibus eligendi accusantium optio inventore?</p> <br>
+
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil eius deleniti placeat ea omnis voluptates odio debitis dolor, explicabo sint quo a neque obcaecati dicta, maxime et cumque, adipisci totam! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem blanditiis, nihil veritatis sint ullam totam, libero et consectetur sunt dignissimos, incidunt velit nesciunt provident optio numquam dicta voluptate. Tempore, inventore? Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, natus? Ipsum suscipit, velit adipisci corporis voluptates recusandae, ipsa, omnis dolorem ad tempora delectus necessitatibus ipsam laboriosam nobis neque voluptatem aspernatur?</p> <br>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea eaque rerum pariatur eos rem dolores natus optio itaque. Nisi, veritatis ducimus! Nulla laboriosam voluptate fugit recusandae sit saepe dolor alias! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Excepturi, similique laboriosam omnis sunt tempore commodi consectetur cumque magni sint! Error explicabo dicta dolore excepturi, reprehenderit odio ullam aperiam repellat veritatis.</p> <br>
+
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima accusantium vel quos corporis saepe officiis ducimus, odit quo, voluptate quae similique! Blanditiis dignissimos officiis ipsam tenetur pariatur alias natus Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minus iure deserunt quisquam ab nostrum ipsam tempore consectetur tenetur ipsum non dicta repellat cum assumenda pariatur mollitia placeat quas, natus deleniti.</p> <br>
+
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Error odio nostrum quidem voluptate nam nobis at temporibus. Aperiam enim, laudantium, nam quaerat quidem quae velit assumenda, iure magni quibusdam neque.</p>
+        </article>
+    </main>
+    <script>
+
+        function mudouTamanho() {
+            if (window.innerWidth >= 768){
+            itens.style.display = 'block'
+            } else {
+                itens.style.display = 'none'
+            }
+        }
+
+        function ClickMenu() {
+            if (itens.style.display == 'block') {
+                itens.style.display = 'none'
+            } else {
+                itens.style.display = 'block'
+            }
+        }
+    </script>
+</body>
+</html>
